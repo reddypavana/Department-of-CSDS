@@ -73,7 +73,7 @@ const App = () => {
                   }
                 />
 
-                {/* ---------- CATCH ALL ---------- */}
+                {/* ---------- CATCH ALL ROUTE ---------- */}
                 <Route path="*" element={<NotFound />} />
 
               </Routes>
